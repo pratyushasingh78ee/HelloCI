@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HelloCI.Api/HelloCI.Api.csproj" />
+  <Project Path="HelloCI.Tests/HelloCI.Tests.csproj" />
+</Solution>
